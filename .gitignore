@@ -1,1 +1,5 @@
-.idea/
+Newdata/
+Data/
+*.bin
+__pycache__/
+*.pyc
